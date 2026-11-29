@@ -1033,7 +1033,7 @@ footer {
 .blog-card-title {
     margin: 0;
     color: #111;
-    font-size: clamp(1rem, 1vw + 0.7rem, 1.4rem);
+    font-size: clamp(0.95rem, 0.8vw + 0.65rem, 1.2rem);
     line-height: 1.35;
     font-weight: 400;
     font-family: Georgia, "Times New Roman", serif;
@@ -1043,7 +1043,7 @@ footer {
     color: #444;
     font-size: 0.95rem;
     line-height: 1.5;
-    margin-top: -4px;
+    margin: -4px 0 0;
 }
 
 .blog-card-author {
@@ -1078,11 +1078,11 @@ footer {
     font-family: Georgia, "Times New Roman", serif;
 }
 
-/* Line up image, title, writer, summary and Read More across cards in a row */
+/* Line up image, title, date, writer, summary and Read More across cards in a row */
 @supports (grid-template-rows: subgrid) {
     .blog-card {
         display: grid;
-        grid-row: span 5;
+        grid-row: span 6;
         grid-template-rows: subgrid;
         row-gap: 12px;
     }
