@@ -1053,12 +1053,10 @@ footer {
     font-weight: 600;
 }
 
-/* Every summary is cut to the same number of lines, ending in "…" */
+/* Every summary is cut to the same number of lines and fades into "Read More" */
 .blog-card-excerpt {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 5;
-    line-clamp: 5;
+    position: relative;
+    max-height: calc(1.7em * 5);
     overflow: hidden;
     margin: 0;
     color: #111;
@@ -1073,22 +1071,22 @@ footer {
     font-weight: 600;
 }
 
-.blog-card > .read-more {
-    align-self: flex-start;
-    font-family: Georgia, "Times New Roman", serif;
+/* Sits over the end of the last line; the white gradient fades the text into it */
+.blog-card-excerpt .read-more {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    padding-left: 4em;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), #fff 3.5em);
 }
 
-/* Line up image, title, date, writer, summary and Read More across cards in a row */
+/* Line up image, title, date, writer and summary across cards in a row */
 @supports (grid-template-rows: subgrid) {
     .blog-card {
         display: grid;
-        grid-row: span 6;
+        grid-row: span 5;
         grid-template-rows: subgrid;
         row-gap: 12px;
-    }
-
-    .blog-card > .read-more {
-        justify-self: start;
     }
 }
 
