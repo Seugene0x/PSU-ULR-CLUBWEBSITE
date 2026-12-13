@@ -130,6 +130,11 @@ nav {
     margin-bottom: 8px;
 }
 
+.mission .disclaimer {
+    font-size: 0.95rem;
+    color: #555;
+}
+
 .board-title {
     border-bottom: 2px solid #06013b;
     max-width: 1100px;
